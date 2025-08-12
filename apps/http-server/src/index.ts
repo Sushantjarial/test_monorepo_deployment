@@ -21,3 +21,5 @@ app.post("/users", async (req: express.Request, res: express.Response) => {
     res.status(500).json({ error: "Failed to create user" });
   }
 });
+
+app.listen(4000);
